@@ -1,0 +1,27 @@
+{
+  "name": "universal-pos",
+  "version": "1.0.0",
+  "description": "Universal Point of Sale System",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd pos-backend && npm run dev",
+    "dev:frontend": "cd pos-frontend && npm run dev",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd pos-backend && npm run build",
+    "build:frontend": "cd pos-frontend && npm run build",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "cd pos-backend && npm start",
+    "start:frontend": "cd pos-frontend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "date-fns": "^4.1.0",
+    "lucide-react": "^1.7.0",
+    "react-chartjs-2": "^5.3.1",
+    "recharts": "^3.8.1",
+    "socket.io-client": "^4.8.3"
+  }
+}
